@@ -1,224 +1,267 @@
-# moneygowhere
-I wrote this with Claude AI because I need to quickly find out where my money is going
+# MoneyGoWhere - Personal Finance Tracker (Kakeibo Method)
 
-## Two-Step Workflow
+A Python-based expense tracking system for POSB/DBS bank statements using the Japanese Kakeibo budgeting methodology.
 
-### Step 1: Extract Transactions from PDFs
+## 🎯 Purpose
+
+This system helps you:
+- Track where your money comes from and where it goes
+- Practice Kakeibo (家計簿) - the Japanese art of mindful spending
+- Categorize expenses into **Survival (Needs)** vs **Culture (Wants)**
+- Gain insights into your spending patterns
+
+## 📋 Prerequisites
+
+- Python 3.11+
+- POSB/DBS bank statements in PDF format
+
+## 🚀 Quick Start
+
+### 1. Install Dependencies
 
 ```bash
-python extract_transactions.py
+pip3 install pdfplumber pandas
 ```
 
-**What it does:**
-- Parses your Credit Card, Debit Card, and Bank Account statements
-- Extracts: Date, Merchant, Amount, Source
-- Outputs: `transactions_raw.csv` with empty category columns
+### 2. Organize Your Statements
 
-**Output:** Raw transactions ready for YOU to categorize
+Place your PDF statements in the `Statements/` folder with these naming conventions:
+- `Credit Cards Consolidated Statement_<Month><Year>.pdf`
+- `Debit Card Statement_<Month><Year>.pdf`
+- `Deposit Account Statement_<Month><Year>.pdf`
 
-### Step 2: Apply Merchant Mappings (Optional Helper)
+Example:
+```
+Statements/
+  ├── Credit Cards Consolidated Statement_Jan2025.pdf
+  ├── Debit Card Statement_Jan2025.pdf
+  └── Deposit Account Statement_Jan2025.pdf
+```
+
+**Optional**: For complete transaction coverage, you can also add web-exported transaction history PDFs to the `transaction_history/` folder. These will be automatically integrated with your monthly statements.
+
+### 3. Process Statements (One Command!)
 
 ```bash
-python categorize_merchants.py
+python3 process_statements.py Jan 2025
 ```
 
-**What it does:**
-- Reads `merchant_mappings.csv` (a simple lookup table YOU maintain)
-- Auto-fills categories for merchants you've already classified
-- Shows you which merchants still need manual review
+This runs all steps automatically:
+1. **Extract** transactions from PDF statements
+2. **Integrate** with transaction history (if available)
+3. **Categorize** transactions using merchant mappings
+4. **Analyze** spending patterns with Kakeibo method
 
-## The Merchant Mapping System
+**Note**: If uncategorized merchants are found, the pipeline will **pause** and prompt you to categorize them in `merchant_mappings.csv`. Simply fill in the categories and re-run the command to continue.
 
-### How It Works
+## 📂 Project Structure
 
-1. **You maintain a CSV file** (`merchant_mappings.csv`) that looks like:
+```
+moneygowhere/
+├── Statements/                          # Monthly PDF statements go here
+├── transaction_history/                 # Optional: Web-exported transaction history PDFs
+├── csv_outputs/                         # Generated CSV files
+├── Results/                             # Financial analysis reports
+├── extract_transactions.py              # Step 1: Extract from PDFs
+├── process_transaction_history.py       # Process transaction history PDFs
+├── integrate_transaction_history.py     # Step 2: Merge history with statements
+├── categorize_merchants.py              # Step 3: Categorize transactions
+├── analyze_spending.py                  # Step 4: Analyze spending
+├── process_statements.py                # Master script (runs all steps)
+├── merchant_mappings.csv                # Merchant categorization rules
+└── README.md                            # This file
+```
+
+## 🔧 Individual Scripts
+
+If you need to run steps individually:
+
+### Extract Transactions
+```bash
+python3 extract_transactions.py Jan 2025
+```
+Parses PDF statements and creates `transactions_Jan2025_raw.csv`
+
+### Process Transaction History (Optional)
+```bash
+python3 process_transaction_history.py
+```
+Processes all transaction history PDFs in `transaction_history/` folder and creates `transaction_history_all.csv`. This gives you a complete view of all transactions including:
+- Salary credits
+- PayNow receipts from friends
+- ATM withdrawals
+- Transactions that may not appear in monthly statements
+
+**Key Features**:
+- Correctly identifies Debit vs Credit columns
+- Marks internal transfers (PayLah top-ups) as `transfer` type
+- Excludes transfers from income/expense calculations
+
+### Categorize Merchants
+```bash
+python3 categorize_merchants.py Jan 2025
+```
+Applies merchant mappings and creates `transactions_Jan2025_categorized.csv`
+
+### Analyze Spending
+```bash
+python3 analyze_spending.py Jan 2025
+```
+Generates detailed financial analysis report
+
+## 📊 Understanding the Output
+
+### Financial Summary
+- **Total Income**: Money coming in (salary, interest, etc.)
+- **Total Expenses**: Money going out
+- **Net Savings/Deficit**: Difference between income and expenses
+- **Savings Rate**: Percentage of income saved
+
+**Note**: Internal transfers between your own accounts (categorized as "Transfer/Own Account") are automatically excluded from both income and expense calculations, as they represent money movement rather than actual income or spending.
+
+### Kakeibo Categories
+
+**Survival (Needs) 必要経費** - Essential expenses:
+- Housing (rent, utilities)
+- Groceries
+- Transport
+- Healthcare
+- Bills
+
+**Culture (Wants) 娯楽費** - Optional expenses:
+- Dining Out
+- Shopping
+- Entertainment
+- Fitness
+- Travel
+
+## 🎨 Customizing Merchant Mappings
+
+Edit `merchant_mappings.csv` to customize categorization:
 
 ```csv
 merchant_pattern,category,subcategory,notes
 DON DON DONKI,Survival (Needs),Groceries,Japanese supermarket
-GRAB,Survival (Needs),Transport,Ride-hailing
-STARBUCKS,Culture (Wants),Dining Out,Coffee
-CHALLENGER,Culture (Wants),Shopping,Electronics
+STARBUCKS,Culture (Wants),Dining Out,Coffee shop
 ```
 
-2. **The script matches merchant names** against your patterns
-3. **You decide the categories** - the script just applies your rules
+**Pattern Matching**: The system uses substring matching. For example:
+- `DON DON DONKI` matches "DON DON DONKI-CLARKE Q" and "DON DON DONKI - JEM"
 
-### First Time Setup
+**Automatic Merchant Detection**:
+When you run `process_statements.py`, the system will:
+1. Automatically detect uncategorized merchants
+2. Add them to `merchant_mappings.csv` with `TODO: Categorize this merchant` notes
+3. **Pause the pipeline** and prompt you to categorize them
+4. Resume analysis after you re-run the script with categorized merchants
 
-1. Run `extract_transactions.py` to get your raw transactions
-2. Run `categorize_merchants.py` - it creates a template mapping file
-3. Open `merchant_mappings.csv` in Excel/Google Sheets
-4. Add your frequently-used merchants with their categories
-5. Re-run `categorize_merchants.py` to apply your mappings
+This ensures all transactions are properly categorized before generating your Kakeibo analysis.
 
-### Monthly Workflow (5 minutes)
+## 🤔 Kakeibo Reflection Questions
 
-```bash
-# 1. Download PDFs from digibank
-# 2. Run extraction
-python extract_transactions.py
+After reviewing your analysis, reflect on:
 
-# 3. Apply your existing merchant mappings
-python categorize_merchants.py
+1. **How much money do you have?**
+   - Review your total income
 
-# 4. Review uncategorized merchants
-# Open transactions_categorized.csv
-# Manually categorize the ~20-30 new/unknown merchants
+2. **How much money would you like to save?**
+   - Set a realistic savings goal
 
-# 5. Update your merchant mappings CSV
-# Add the new merchants you categorized
-# Next month, they'll auto-categorize!
+3. **How much money are you spending?**
+   - Review total expenses and breakdown
+
+4. **How can you improve?**
+   - Which "Culture (Wants)" expenses brought joy?
+   - Which expenses were impulsive vs. necessary?
+   - Can you reduce spending in any category?
+
+## 💡 Tips
+
+1. **Regular Processing**: Process statements monthly to track trends
+2. **Review Patterns**: Look for recurring high expenses
+3. **Set Goals**: Aim for at least 10-20% savings rate
+4. **Mindful Spending**: Before "Culture (Wants)" purchases, ask if they bring genuine value
+5. **Internal Transfers**: Transactions between your own accounts are automatically marked as "Transfer/Own Account" and excluded from income/expense calculations
+
+## 🔍 Sample Analysis Output
+
+```
+============================================================
+💹 FINANCIAL SUMMARY
+============================================================
+
+  Total Income:    $    5,198.00
+  Total Expenses:  $    4,678.37
+  Net Savings:     $      519.63 ✓
+  Savings Rate:            10.0%
+
+============================================================
+💸 EXPENSES - Where Your Money Goes (Kakeibo Method)
+============================================================
+
+  Survival (Needs) 必要経費        $  1,721.16  ( 36.8%)
+  Culture (Wants) 娯楽費          $  2,957.21  ( 63.2%)
 ```
 
-## Your January 2025 Data
+## 📜 Transaction History Integration
 
-**Total Transactions:** 100  
-**Total Amount:** $10,725.97
+### Why Use Transaction History?
 
-**Breakdown:**
-- Internal transfers: $8,023.50 (you can exclude these)
-- Actual expenses: $2,702.47
+Monthly PDF statements might not include all transactions. For complete financial tracking, you can export transaction history from your online banking and the system will automatically integrate it.
 
-**Top Expenses:**
-- TOKU F&B: $280.50
-- Challenger: $249.00
-- Jibiru: $179.85
-- AIA/Kimchi: $151.07
+### How to Get Transaction History
 
-**First Run Results:**
-- Auto-categorized: 26/100 (using template mappings)
-- Need manual review: 74 transactions
-- Unique merchants: 51
+1. Log into POSB/DBS Internet Banking
+2. Go to "View Transaction History"
+3. Select your account and date range
+4. Download/Print as PDF
+5. Save to `transaction_history/` folder
 
-**After you build your mapping CSV:**
-- Month 2: Auto-categorize ~60-70%
-- Month 3: Auto-categorize ~80-90%
-- Month 4+: Auto-categorize ~95%
+### What Gets Captured
 
-## Files Generated
+Transaction history PDFs include transactions that monthly statements might miss:
+- ✓ **Salary deposits** (correctly shown as credit)
+- ✓ **PayNow receipts** from friends
+- ✓ **ATM withdrawals**
+- ✓ **Interest earned**
+- ✓ **All debit card transactions** (even recent ones)
 
-1. **transactions_raw.csv** - Pure extraction, no categories
-   - Columns: date, merchant, amount, source, category (empty), subcategory (empty), notes (empty)
-   - **This is your master file for manual categorization**
+### How It Works
 
-2. **merchant_mappings.csv** - Your reusable lookup table
-   - Columns: merchant_pattern, category, subcategory, notes
-   - **YOU maintain this - it learns your spending patterns**
+When you run `python3 process_statements.py <month> <year>`, the pipeline:
+1. Extracts transactions from monthly PDF statements
+2. **Automatically** extracts matching month's data from transaction history
+3. Merges both sources (removing duplicates)
+4. Categorizes all transactions
+5. Generates complete financial analysis
 
-3. **transactions_categorized.csv** - Auto-filled where possible
-   - Same as raw, but category/subcategory filled from your mappings
-   - **Review and complete the blanks**
+**Example**: For August 2025
+- Monthly statements: 97 transactions
+- Transaction history: 109 transactions
+- **Merged total**: 206 transactions (complete picture!)
 
-## Merchant Mapping Tips
+### Special Handling
 
-### Good Patterns
-```csv
-merchant_pattern,category,subcategory,notes
-DON DON DONKI,Survival (Needs),Groceries,Catches all Don Don Donki stores
-BUS/MRT,Survival (Needs),Transport,All public transport
-GRAB,Survival (Needs),Transport,All Grab rides
-7-ELEVEN,Optional (Extras),Convenience,All 7-Eleven locations
-```
+The system intelligently handles:
+- **Internal transfers**: PayLah top-ups marked as `transfer` (excluded from income/expenses)
+- **Debit vs Credit**: Correctly identifies which column in the PDF
+- **Generic patterns**: Auto-categorizes common transactions like PayNow receipts and ATM withdrawals
 
-### Pattern Matching
-- Matching is case-insensitive
-- Partial matches work: "DONKI" matches "DON DON DONKI - JEM"
-- Be specific for ambiguous names: Use "STARBUCKS" not just "STAR"
+## 🐛 Troubleshooting
 
-### Categories
-Use whatever categories make sense for YOUR Kakeibo:
-- Survival (Needs)
-- Culture (Wants)  
-- Optional (Extras)
-- Unexpected
+**Issue**: "No module named 'pdfplumber'"
+**Solution**: Run `pip3 install pdfplumber pandas`
 
-Or create your own!
+**Issue**: "File not found"
+**Solution**: Ensure PDFs are in `Statements/` folder with correct naming
 
-## Example Monthly Workflow
+**Issue**: "Wrong year for transactions"
+**Solution**: The script handles cross-year statements automatically (e.g., Dec 2024 in Jan 2025 statement)
 
-**First month (January):**
-1. Extract → 100 transactions
-2. Categorize → Template matches 26, you manually do 74
-3. Update mappings → Add your 30 most common merchants
-4. Time: ~30 minutes
+## 📝 License
 
-**Second month (February):**
-1. Extract → 95 transactions
-2. Categorize → Auto-matches 65, you manually do 30
-3. Update mappings → Add 10 new merchants
-4. Time: ~15 minutes
+Personal use project. Feel free to adapt for your own needs.
 
-**Third month onwards:**
-1. Extract → ~90 transactions
-2. Categorize → Auto-matches ~80, you manually do ~10
-3. Update mappings → Add 2-3 new merchants
-4. Time: ~5 minutes
+## 🙏 Acknowledgments
 
-## Advanced: Editing the Mapping CSV
-
-### In Excel/Google Sheets:
-1. Open `merchant_mappings.csv`
-2. Add rows for your merchants
-3. Save as CSV
-4. Re-run `categorize_merchants.py`
-
-### Common Merchants to Add:
-
-**Groceries:**
-- SHENG SIONG SUPERMKT
-- COLD STORAGE
-- FAIRPRICE FINEST
-
-**Dining:**
-- TOKU F&B PTE LTD
-- IZAKAYA
-- GYUKATSU
-- Your favorite restaurants
-
-**Transport:**
-- BUS/MRT
-- GRAB
-- GOJEK
-
-**Entertainment:**
-- STEAMGAMES.COM
-- TIMEZONE
-- GYM/FITNESS
-- WATERBOMB
-
-**Shopping:**
-- UNIQLO
-- CHALLENGER
-- DAISO JAPAN
-
-## Why This Approach?
-
-✅ **You control categorization** - Script doesn't guess
-✅ **Learns your patterns** - Mapping CSV grows over time
-✅ **Transparent** - You can see and edit all rules
-✅ **Efficient** - Auto-categorizes known merchants
-✅ **Flexible** - Use any categories you want
-
-❌ No AI guessing what's "wants" vs "needs"
-❌ No hardcoded assumptions
-❌ No black box
-
-## Troubleshooting
-
-**"Too many uncategorized merchants!"**
-→ Build your mappings gradually. Start with top 10-20 merchants by amount.
-
-**"Merchant names are messy"**
-→ Use partial patterns. "DONKI" catches all Don Don Donki variants.
-
-**"I want to exclude internal transfers"**
-→ Filter the CSV: Remove rows where merchant = "Advice Funds Transfer"
-
-**"Can I have multiple mappings for one merchant?"**
-→ Yes! First match wins. Order matters in the CSV.
-
----
-
-**Remember:** The goal is NOT to automate everything, but to **reduce repetitive work** while keeping YOU in control of categorization decisions.
-
+Inspired by the Japanese Kakeibo budgeting method created by Motoko Hani in 1904.
