@@ -3,8 +3,344 @@ DON DON DONKI,Survival (Needs),Groceries,Japanese supermarket
 SHENG SIONG,Survival (Needs),Groceries,Local supermarket
 COLD STORAGE,Survival (Needs),Groceries,Supermarket
 FAIRPRICE,Survival (Needs),Groceries,Supermarket
-GRAB,Survival (Needs),Transport,Ride-hailing
+NTUC FP,Survival (Needs),Groceries,Supermarket
+ISETAN SUPERMARKET,Survival (Needs),Groceries,Supermarket
+JASONS,Survival (Needs),Groceries,Gourmet supermarket
+BIRD AVENUE,Survival (Needs),Groceries,Fresh produce
+FRUIT PARADISE,Culture (Wants),Dining Out,Desserts
+GRAB,Culture (Wants),Transport,Ride-hailing
 BUS/MRT,Survival (Needs),Transport,Public transport
+HELLORIDE,Culture (Wants),Transport,Ride-hailing
+TONG TAR TRANSPORT,Culture (Wants),Transport,Private hire
+FLYSCOOT,Culture (Wants),Transport,Flight
 SINGTEL,Survival (Needs),Utilities,Mobile/Internet
+GIGA,Survival (Needs),Utilities,Mobile/Internet
+GREAT EASTERN LIFE,Survival (Needs),Insurance,Life insurance
+NUHS PTE LTD,Survival (Needs),Healthcare,Medical
+K O CHAN ENT SINUS,Survival (Needs),Healthcare,Medical
+7-ELEVEN,Culture (Wants),Groceries,Convenience store
+GUARDIAN,Survival (Needs),Healthcare,Pharmacy
+WATSONS,Survival (Needs),Healthcare,Pharmacy
+UNITY BY FAIRPRICE,Survival (Needs),Healthcare,Pharmacy
+APAC VENDINGS,Culture (Wants),Groceries,Vending machine
 STARBUCKS,Culture (Wants),Dining Out,Coffee shop
+THE COFFEE BEAN,Culture (Wants),Dining Out,Coffee shop
+DAL.KOMM COFFEE,Culture (Wants),Dining Out,Coffee shop
+RISECOFFEE,Culture (Wants),Dining Out,Coffee shop
+ROUND BOY ROASTERS,Culture (Wants),Dining Out,Coffee shop
+MAYS KAFE,Culture (Wants),Dining Out,Coffee shop
+SALTED CARAMEL,Culture (Wants),Dining Out,Coffee shop
+TIONG BAHRU BAKERY,Culture (Wants),Dining Out,Bakery/Cafe
+YA KUN CAFE,Culture (Wants),Dining Out,Local cafe
+TOAST BOX,Culture (Wants),Dining Out,Local cafe
+KOPI & TARTS,Culture (Wants),Dining Out,Cafe
+CHICHA SAN CHEN,Culture (Wants),Dining Out,Bubble tea
+PLAYMADE,Culture (Wants),Dining Out,Bubble tea
+TEA EXPLORER,Culture (Wants),Dining Out,Tea shop
+NET*WANPO TEA SHOP,Culture (Wants),Dining Out,Tea shop
+IZAKAYA NIJUMARU,Culture (Wants),Dining Out,Japanese restaurant
+TOKU F&B,Culture (Wants),Dining Out,Japanese restaurant
+JIBIRU PTE. LTD.,Culture (Wants),Dining Out,Japanese restaurant
+NANTSUTTEI,Culture (Wants),Dining Out,Japanese restaurant
+MARUTAMA,Culture (Wants),Dining Out,Japanese restaurant
+HAKATA IKKOUSHA,Culture (Wants),Dining Out,Japanese restaurant
+MENSHO TOKYO,Culture (Wants),Dining Out,Japanese restaurant
+TSUKIJI SUSHI TEN,Culture (Wants),Dining Out,Japanese restaurant
+KISEKI,Culture (Wants),Dining Out,Japanese restaurant
+KADOHACHI,Culture (Wants),Dining Out,Japanese restaurant
+GYUKATSU KYOTO,Culture (Wants),Dining Out,Japanese restaurant
+GYOZA KING KEISUKE,Culture (Wants),Dining Out,Japanese restaurant
+RAMEN SOSHIJI,Culture (Wants),Dining Out,Japanese restaurant
+RAMEN CHAMPION,Culture (Wants),Dining Out,Japanese restaurant
+FOMO* RAMEN CHAMPION,Culture (Wants),Dining Out,Japanese restaurant
+BUTAHAGE,Culture (Wants),Dining Out,Japanese restaurant
+SAIZERIYA,Culture (Wants),Dining Out,Japanese restaurant
+TEMPURA MAKINO,Culture (Wants),Dining Out,Japanese restaurant
+TENDON TENYA,Culture (Wants),Dining Out,Japanese restaurant
+TONKOTSU KAZAN RAMEN,Culture (Wants),Dining Out,Japanese restaurant
+YOSHINOYA,Culture (Wants),Dining Out,Japanese restaurant
+SUKIYA,Culture (Wants),Dining Out,Japanese restaurant
+TS/MUGIWARA,Culture (Wants),Dining Out,Japanese restaurant
+WADORI,Culture (Wants),Dining Out,Japanese restaurant
+THE MODERN IZAKAYA,Culture (Wants),Dining Out,Japanese restaurant
+TSUTA SPORE,Culture (Wants),Dining Out,Japanese restaurant
+KAIOHDON,Culture (Wants),Dining Out,Japanese restaurant
+TEMPURA UDON,Culture (Wants),Dining Out,Japanese restaurant
+GINDACO,Culture (Wants),Dining Out,Japanese restaurant
+AJISEN TANJIRO,Culture (Wants),Dining Out,Japanese restaurant
+BJR - KAGEYAMA,Culture (Wants),Dining Out,Japanese restaurant
+BJR-NEW MANLEE BKT,Culture (Wants),Dining Out,Local restaurant
+CHIYODA SUSHI,Culture (Wants),Dining Out,Japanese restaurant
+DARUMA TAVERN,Culture (Wants),Dining Out,Japanese restaurant
+ITACHO SUSHI,Culture (Wants),Dining Out,Japanese restaurant
+KYOTO RAMEN HACHICKEN,Culture (Wants),Dining Out,Japanese restaurant
+SANDAIME BUNJI,Culture (Wants),Dining Out,Japanese restaurant
+TSUKUNE ICHIGO,Culture (Wants),Dining Out,Japanese restaurant
+WWW.KEISUK,Culture (Wants),Dining Out,Japanese restaurant
+GOKOKU JAPANESE BAKERY,Culture (Wants),Dining Out,Japanese bakery
+NOBU YA,Culture (Wants),Dining Out,Japanese restaurant
+OHSHO,Culture (Wants),Dining Out,Japanese restaurant
+SAKE+,Culture (Wants),Dining Out,Japanese restaurant
+CHUAN TAIZI MALATANG,Culture (Wants),Dining Out,Chinese restaurant
+NUNSARAM,Culture (Wants),Dining Out,Korean restaurant
+PAIKS BIBIM,Culture (Wants),Dining Out,Korean restaurant
+DAEBAK KOREAN RESTAUR,Culture (Wants),Dining Out,Korean restaurant
+MANNA KOREAN RESTAURAN,Culture (Wants),Dining Out,Korean restaurant
+AIA/KIMCHI,Culture (Wants),Dining Out,Korean restaurant
+APTSG BHC CHICKEN,Culture (Wants),Dining Out,Korean restaurant
+OMA SPOON,Culture (Wants),Dining Out,Korean restaurant
+Y Y VIETNAM CUISINE,Culture (Wants),Dining Out,Vietnamese restaurant
+THACHANGTHAI,Culture (Wants),Dining Out,Thai restaurant
+87 JUST THAI,Culture (Wants),Dining Out,Thai restaurant
+BANGKOK BITES,Culture (Wants),Dining Out,Thai restaurant
+ROYAL CURRIE,Culture (Wants),Dining Out,Thai restaurant
+SUPER THAI,Culture (Wants),Dining Out,Thai restaurant
+CRAZY RICH THAI TOAST,Culture (Wants),Dining Out,Thai restaurant
+PRATUNAM PLUS,Culture (Wants),Dining Out,Thai restaurant
+HOLAMEXICO,Culture (Wants),Dining Out,Mexican restaurant
+CHIMICHANGA,Culture (Wants),Dining Out,Mexican restaurant
+GUZMAN Y GOMEZ,Culture (Wants),Dining Out,Mexican restaurant
+WWW.PAPIS-TACOS,Culture (Wants),Dining Out,Mexican restaurant
+LE NOIR MBS,Culture (Wants),Dining Out,Fine dining
+CEDELE,Culture (Wants),Dining Out,Healthy dining
+THE SOUP SPOON,Culture (Wants),Dining Out,Soup restaurant
+THE PROVIDORE,Culture (Wants),Dining Out,Cafe/Restaurant
+SCRAMBLED EGG RICE,Culture (Wants),Dining Out,Local restaurant
+ASTONS,Culture (Wants),Dining Out,Western restaurant
+MUDDY MURPHY'S IRISH P,Culture (Wants),Dining Out,Irish pub
+PAULANER BRAUHAUS,Culture (Wants),Dining Out,German restaurant
+DIPNDIP,Culture (Wants),Dining Out,Dessert
+GODIVA,Culture (Wants),Dining Out,Chocolate/Dessert
+CHATERAISE,Culture (Wants),Dining Out,Dessert/Bakery
+OTTIE PANCAKES,Culture (Wants),Dining Out,Dessert
+WARABIMOQI,Culture (Wants),Dining Out,Dessert
+MCDONALD'S,Culture (Wants),Dining Out,Fast food
+KFC,Culture (Wants),Dining Out,Fast food
+JOLLIBEE,Culture (Wants),Dining Out,Fast food
+OLD CHANG KEE,Culture (Wants),Dining Out,Local fast food
+PIZZA MASTERS,Culture (Wants),Dining Out,Pizza
+PEPERONI PIZZERIA,Culture (Wants),Dining Out,Pizza
+328 KATONG LAKSA,Culture (Wants),Dining Out,Local food
+KOUFU,Culture (Wants),Dining Out,Food court
+KOPITIAM,Culture (Wants),Dining Out,Food court
+NET*2 THUMBS UP HAINAN,Culture (Wants),Dining Out,Local food
+CHIC A BOO,Culture (Wants),Dining Out,Restaurant
+HAWKERS STREET,Culture (Wants),Dining Out,Hawker food
+BOARDING GATE,Culture (Wants),Dining Out,Restaurant
+BATTERCATCH,Culture (Wants),Dining Out,Restaurant
+BROTHERS RAMEN,Culture (Wants),Dining Out,Japanese restaurant
+CALBEE POP-UP STORE,Culture (Wants),Dining Out,Snacks
+D'PENYETZ,Culture (Wants),Dining Out,Restaurant
+DA XI,Culture (Wants),Dining Out,Chinese restaurant
+DEBIA*EAST EIGHT,Culture (Wants),Dining Out,Restaurant
+DOUGH MAGIC,Culture (Wants),Dining Out,Bakery
+EAT 3 BOWLS,Culture (Wants),Dining Out,Restaurant
+EB *EAST COAST COMEDY,Culture (Wants),Entertainment,Comedy show
+EB *RUMBLE IN FOO CHOW,Culture (Wants),Entertainment,Event
+FIRST FRONTIER FOOD,Culture (Wants),Dining Out,Restaurant
+FISH MART SAKURAYA,Culture (Wants),Dining Out,Japanese restaurant
+FJ WG,Culture (Wants),Dining Out,Restaurant
+FK DUNAMIS GROUP,Culture (Wants),Dining Out,Restaurant
+GRAINSANDCOMBC,Culture (Wants),Dining Out,Restaurant
+GROUNDSEASAW SHOP,Culture (Wants),Dining Out,Restaurant
+HERO'S,Culture (Wants),Dining Out,Restaurant
+HOKKAIDO MARCHE,Culture (Wants),Dining Out,Japanese restaurant
+LA TENDO,Culture (Wants),Shopping,Restaurant
+LIU LANG MIAN NOOD,Culture (Wants),Dining Out,Noodles
+LUCKY MANOK,Culture (Wants),Dining Out,Filipino restaurant
+MAJI CURRY,Culture (Wants),Dining Out,Japanese curry
+MAIXIANG STC,Culture (Wants),Dining Out,Restaurant
+MKLEVURENATURELLEARC,Culture (Wants),Dining Out,Restaurant
+MONIGIRI,Culture (Wants),Dining Out,Japanese onigiri
+MOOM PTE LTD,Culture (Wants),Dining Out,Restaurant
+MUNICH H4,Culture (Wants),Dining Out,Restaurant
+NET*KAWATA HOUSE,Culture (Wants),Shopping,Restaurant
+NET*ORIGINAL BOTAK JON,Culture (Wants),Dining Out,Local restaurant
+NET*SUBWAY,Culture (Wants),Dining Out,Fast food
+NEW STAGE FOOD,Culture (Wants),Dining Out,Restaurant
+NOB S KITCHEN,Culture (Wants),Dining Out,Restaurant
+OTOKO RAMEN,Culture (Wants),Dining Out,Japanese restaurant
+PLATES PALATES,Culture (Wants),Dining Out,Restaurant
+QIN JI ROUGAMO,Culture (Wants),Dining Out,Chinese restaurant
+REFUEL,Culture (Wants),Dining Out,Restaurant
+ROYCECO,Culture (Wants),Dining Out,Chocolate/Dessert
+SARDAR TANDORI,Culture (Wants),Dining Out,Indian restaurant
+SCARLETT,Survival (Needs),Groceries,Chinese Supermarket
+SNP*BARIUMA,Culture (Wants),Dining Out,Japanese restaurant
+STUFF'D,Culture (Wants),Dining Out,Restaurant
+TAKEDA GARDEN,Culture (Wants),Dining Out,Restaurant
+TENDERBEST MACIK TUCKS,Culture (Wants),Dining Out,Restaurant
+THE ASSEMBLY GROUND,Culture (Wants),Dining Out,Restaurant
+THREE PLUS ONE 2,Culture (Wants),Dining Out,Restaurant
+TIMBRE+ BOTTLE SHOP,Culture (Wants),Dining Out,Bar/Restaurant
+TOOBUKU,Culture (Wants),Dining Out,Restaurant
+UMART_BOAT QUAY,Culture (Wants),Dining Out,Restaurant
+UNCLE HO'S TUCKSHOP,Culture (Wants),Dining Out,Vietnamese restaurant
+VANDA,Culture (Wants),Dining Out,Restaurant
+WOK HEY,Culture (Wants),Dining Out,Local restaurant
+WWW.RES.COM* RAMENKIOU,Culture (Wants),Dining Out,Japanese restaurant
+XIN WANG,Culture (Wants),Dining Out,Hong Kong cafe
+YUNOMORI ONSEN & SPA,Culture (Wants),Entertainment,Spa/Wellness
+FP*FOOD PANDA,Culture (Wants),Dining Out,Food delivery
+KPAY*STREET FOOD PARAD,Culture (Wants),Dining Out,Food court
+GET*GET*NIU DIAN,Culture (Wants),Dining Out,Restaurant
 CHALLENGER,Culture (Wants),Shopping,Electronics
+BEST DENKI,Culture (Wants),Shopping,Electronics
+ISTUDIO,Culture (Wants),Shopping,Electronics
+NET*XTREME SOLUTION,Culture (Wants),Shopping,Electronics/Tech
+UNIQLO,Culture (Wants),Shopping,Clothing
+BATA,Culture (Wants),Shopping,Footwear
+THE SHIRT BAR,Culture (Wants),Shopping,Clothing
+IKEA,Survival (Needs),Shopping,Furniture/Home
+NITORI,Survival (Needs),Shopping,Furniture/Home
+DAISO JAPAN,Survival (Needs),Shopping,$2 shop
+MR D.I.Y.,Survival (Needs),Shopping,DIY/Hardware
+NIPPON HOME,Survival (Needs),Shopping,Home goods
+JAPAN HOME,Survival (Needs),Shopping,Japanese goods
+JAPAN IPL EXPRESS,Culture (Wants),Shopping,Self Care
+KIEHLS,Culture (Wants),Shopping,Beauty
+INNISFREE,Culture (Wants),Shopping,Beauty
+BEAUTY LANGUAGE,Culture (Wants),Shopping,Beauty
+WELCIA,Survival (Needs),Shopping,Beauty/Healthcare
+POPULAR BOOK,Culture (Wants),Shopping,Books/Stationery
+KINOKUNIYA,Culture (Wants),Shopping,Books
+TANGS,Culture (Wants),Shopping,Department store
+ISETAN,Culture (Wants),Shopping,Department store
+DECATHLON,Culture (Wants),Shopping,Sports equipment
+GO SPORTS,Culture (Wants),Shopping,Sports equipment
+HOBBY ART GALLERY,Culture (Wants),Shopping,Art supplies/Hobby
+GAMES @ PI,Culture (Wants),Shopping,Games
+HANDS,Culture (Wants),Shopping,Variety store
+MIX.STORE,Culture (Wants),Shopping,Fashion/Accessories
+SWAPAHOLIC,Culture (Wants),Shopping,Fashion
+247 FITNESS SINGAPORE,Culture (Wants),Fitness,Gym membership
+FERRAGOLD ACADEMY,Culture (Wants),Fitness,Massage
+TIMEZONE,Culture (Wants),Entertainment,Arcade
+WATERBOMB SG 2024,Culture (Wants),Entertainment,Event/Festival
+FEVER* VAN GOGH INSIDE,Culture (Wants),Entertainment,Exhibition
+SCIENCE CENTRE,Culture (Wants),Entertainment,Museum/Education
+MANDAI WILDLIFE GROUP,Culture (Wants),Entertainment,Zoo/Wildlife
+GARDENS BY THE BAY,Culture (Wants),Entertainment,Attraction
+LAZADA,Culture (Wants),Shopping,E-commerce
+2C2*LAZADA,Culture (Wants),Shopping,E-commerce
+SHOPEE,Culture (Wants),Shopping,E-commerce
+ALIEXPRESS,Culture (Wants),Shopping,E-commerce
+TRIP.COM,Culture (Wants),Travel,Travel booking
+AGODA.COM,Culture (Wants),Travel,Hotel booking
+STEAMGAMES.COM,Culture (Wants),Entertainment,Gaming
+GOOGLE ONE,Culture (Wants),Subscription,Cloud storage
+GOOGLE,Culture (Wants),Entertainment,Apps/Games
+ANTHROPIC,Culture (Wants),Subscription,AI subscription
+CLAUDE.AI,Culture (Wants),Subscription,AI subscription
+DUET,Culture (Wants),Subscription,Software
+AP MEDIA,Culture (Wants),Entertainment,Media/Entertainment
+ONE LEVELUP,Culture (Wants),Entertainment,Gaming/Entertainment
+KKR 100AM,Culture (Wants),Dining Out,Restaurant
+KOUFU @ V HOTEL,Culture (Wants),Dining Out,Food court
+IKEA CAFE,Culture (Wants),Dining Out,Cafe
+HELIX LEISURE,Income,Salary,Employer
+Interest Earned,Income,Interest,Bank interest
+PayNow Receipt,Income,Transfer In,Money received via PayNow
+Transfer In,Income,Transfer In,Money received from transfers
+245-92316-3,Transfer,Own Account,Internal transfer between own accounts
+BESPOKE HABITAT,Survival (Needs),Housing,Rent payment
+SOCIAL FIGHT COLLECTIVE,Culture (Wants),Fitness,Gym membership
+Bill Payment,Survival (Needs),Bills,Utility/bill payments
+BASE REWARDS,Income,Rewards,Cashback
+BONUS REWARDS - SHOPPING,Income,Rewards,Cashback
+BONUS REWARDS - TRANSPORT,Income,Rewards,Cashback
+SMP - BISCO SAKABA,Culture (Wants),Dining Out,Japanese izakaya
+THINK,Culture (Wants),Shopping,Stationery
+7 ELEVEN- MARGARET DRI,Culture (Wants),Groceries,Convenience store
+CHEN BAO JIE,Survival (Needs),Housing,Rent payment/General housing matters
+SMP JIAK BA FOOD HAVEN,Culture (Wants),Dining Out,Restaurant
+DAILY CHICKEN - BUGIS,Culture (Wants),Dining Out,Restaurant
+MK LEVURE NATURELLE_A,Culture (Wants),Dining Out,Food
+PAYMENT - DBS INTERNET/WIRELESS,Unknown,Unknown,To Do: Manually investigate
+TSUBASA LANGUAGE SERVICES,Culture (Wants),Education,Language lessons
+WRIGHT MAXIMILIAN COSIMO,Culture (Wants),Entertainment,Hangouts
+7 ELEVEN - VENDING MAC,Culture (Wants),Groceries,Convenience store
+Advice FAST Collection DCOM250413NWCYSG IIRGPC10310550855zm4484 Other Value Date : 13 Apr,Culture (Wants),Stocks,To Do: Manually investigate
+Dennis Seah,Culture (Wants),Entertainment,Hangouts
+FOMO PAY PTE. LTD.,Culture (Wants),Shopping,Can be anything
+Felix Foo,Transfer,Own Account,Internal transfer
+INISFREE PTE. LTD.,Culture (Wants),Shopping,Beauty
+MCDONALDS 930170,Culture (Wants),Dining Out,Restaurant
+SHENGSIONG@DAWSONRD,Survival (Needs),Groceries,Supermarket
+Advice FAST Collection DCOM250501WG5MSG IIRGPC121163726jv4jh912 Other Value Date : 01 May,Culture (Wants),Stocks,To Do: Manually investigate
+I LOVE TAIMEI - BUGIS,Culture (Wants),Dining Out,Restaurant
+Oliviatanyiting,Culture (Wants),Date,Date
+WISE ASIA-PACIFIC PTE LTD,Culture (Wants),Travel,Fun money
+BJR-HOTOTOGISU@FUNAN,Culture (Wants),Dining Out,Restaurant
+KITCHEN+WARE-NORTHPOIN,Culture (Wants),Shopping,Household items
+049-ST12 (RASAPURA),Culture (Wants),Dining Out,Restaurant
+049-ST20 (RASAPURA),Culture (Wants),Dining Out,Restaurant
+120-651024-0,Transfer,Own Account,Internal transfer
+Advice 120-651024-0 : I-BANK,Transfer,Own Account,Internal transfer
+BASKIN ROBBINS-HBC,Culture (Wants),Dining Out,Restaurant
+CHEERS - SPORTS HUB RE,Culture (Wants),Groceries,Convenience store
+FOTOHUB - RAFFLES CITY,Culture (Wants),Shopping,Photography
+FP XTRA VIVO,Survival (Needs),Groceries,Supermarket
+GO NOODLE HOUSE,Culture (Wants),Dining Out,Restaurant
+KIWAMI @TPG,Culture (Wants),Dining Out,Restaurant
+MBS049-DR1 (RASAPURA),Culture (Wants),Dining Out,Restaurant
+MEIDI-YA@MILLENIA WALK,Survival (Needs),Groceries,Japanese supermarket
+MEIDI-YA@MW(F&B),Culture (Wants),Dining Out,Restaurant
+POPEYES - PAN PACIFIC,Culture (Wants),Dining Out,Restaurant
+ROMANA PIZZA & PASTA,Culture (Wants),Dining Out,Pizza/Italian
+TAKAGI RAMEN-DHOBY GHA,Culture (Wants),Dining Out,Ramen/Asian
+Advice Remittance Transfer of Funds 0016RF3840969 TIGER BROKERS (SINGA,Culture (Wants),Stocks,Stock brokerage transfer
+02MY PREFERRED PAYMENT PLAN03 (01),Culture (Wants),Installments,Installment
+049-ST16 (RASAPURA),Culture (Wants),Dining Out,Restaurant
+Advice Remittance Transfer of Funds 0016RF4733272 TIGER BROKERS (SINGA Value Date : 05 Aug,Culture (Wants),Stocks,Stock brokerage transfer
+FAMOUS AMOS - CAUSEWAY,Culture (Wants),Dining Out,Restaurant
+LENU @ BUGIS JUNTION,Culture (Wants),Dining Out,Restaurant
+MISTER DONUT - 313 SOM,Culture (Wants),Dining Out,Restaurant
+MUJI-PLAZA SINGAPURA,Culture (Wants),Shopping,Household items
+NOODLE VILLA,Culture (Wants),Dining Out,Restaurant
+SMP*PEUA TUR - FOR YOU,Culture (Wants),Dining Out,Restaurant
+TRIP COM,Culture (Wants),Travel,Travel
+TWYST AT JEM,Culture (Wants),Dining Out,Restaurant
+WINGSTOP - JEM,Culture (Wants),Dining Out,Restaurant
+YA KUN THE CATHAY,Culture (Wants),Dining Out,Restaurant
+02MY PREFERRED PAYMENT PLAN03 (02),Culture (Wants),Installments,Installment
+ANNUAL FEE,Survival (Needs),Bills,Credit card annual fee
+CRANE LIVING - POPUP S,Culture (Wants),Shopping,Household items
+EL CHAPO'S TACO'S,Culture (Wants),Dining Out,Restaurant
+FR VIVO-FENG XIANG BKT,Survival (Needs),Groceries,Supermarket
+FRIED CHICKEN MASTER,Culture (Wants),Dining Out,Restaurant
+GST @ 9%,Survival (Needs),Bills,GST
+HEAVENLYWANG@HWT1ADTR,Culture (Wants),Dining Out,Restaurant
+HUNDRED GRAINS,Culture (Wants),Dining Out,Restaurant
+LOTTE DUTY FREE-T1,Culture (Wants),Shopping,Household items
+SPICY NOODLE OD,Culture (Wants),Dining Out,Restaurant
+TWO CRANES,Culture (Wants),Dining Out,Restaurant
+002MY PREFERRED PAYME (LAST INSTALMENT),Culture (Wants),Installments,Installment
+2280,Culture (Wants),Dining Out,Restaurant
+Advice FAST Collection DCOM251020GC99SG IIRGPC293230616bngqw027 Other Value Date : 20 Oct,Culture (Wants),Stocks,Stocks
+BAKER & COOK@HILLCREST,Culture (Wants),Dining Out,Restaurant
+BAKERYCUISINE,Culture (Wants),Dining Out,Restaurant
+BJR-AJISEN@IMM,Culture (Wants),Dining Out,Restaurant
+BREADTALK CAFE-WESTGAT,Culture (Wants),Dining Out,Restaurant
+BRITISH ESSENTIAL - DA,Survival (Needs),Shopping,Household items
+CALLIGRAPH DUO GALLERI,Culture (Wants),Shopping,Household items
+DEBIA*EACH A CUP (DAW,Culture (Wants),Dining Out,Restaurant
+DEBIA*FRUIT BOX (NG T,Culture (Wants),Dining Out,Restaurant
+FAM CAFE PTE LTD,Culture (Wants),Dining Out,Restaurant
+I LOVE TAIMEI - JEM,Culture (Wants),Dining Out,Restaurant
+JINJJA CHICKEN @ WESTG,Culture (Wants),Dining Out,Restaurant
+KRISPY KREME - IMM,Culture (Wants),Dining Out,Restaurant
+LE TACH VENDING,Culture (Wants),Snacks,Snacks
+OMG DONUT,Culture (Wants),Dining Out,Restaurant
+POPEYES - IMM,Culture (Wants),Dining Out,Restaurant
+RNK DELIGHTS PTE LTD N/A,Culture (Wants),Dining Out,Restaurant
+SANG NILA UTANG MALA P,Culture (Wants),Dining Out,Restaurant
+SHIHLIN TAIWAN - I2,Culture (Wants),Dining Out,Restaurant
+SMILE DESSERT BUGIS,Culture (Wants),Dining Out,Restaurant
+SWEE HENG BAKERY-CL5,Culture (Wants),Dining Out,Restaurant
+TENG SHENG FAMILY KORE,Culture (Wants),Dining Out,Restaurant
+WANG FU SG4 PTE. LTD.,Culture (Wants),Dining Out,Restaurant
+WOOBBEE,Culture (Wants),Dining Out,Restaurant
+YA KUN IMM,Culture (Wants),Dining Out,Restaurant
+YEW KEE DUCK RICE - JE,Culture (Wants),Dining Out,Restaurant
+ZTP GINSENG BIRDNEST-I,Survival (Needs),Medicine,Medicine
